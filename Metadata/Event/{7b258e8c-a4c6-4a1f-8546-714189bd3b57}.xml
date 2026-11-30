@@ -34,6 +34,9 @@
 		<relationship name="timeline">
 			<destination>{edac73d9-de08-4fde-8802-068b302cee21}</destination>
 		</relationship>
+		<relationship name="parameters">
+			<destination>{4f0cd787-37f4-4f34-94dc-1ce605fa0da8}</destination>
+		</relationship>
 		<relationship name="banks">
 			<destination>{71cdcf12-555e-4d4f-b62d-4b11d33e2f6a}</destination>
 		</relationship>
@@ -67,6 +70,11 @@
 		</relationship>
 	</object>
 	<object class="Timeline" id="{edac73d9-de08-4fde-8802-068b302cee21}" />
+	<object class="ParameterProxy" id="{4f0cd787-37f4-4f34-94dc-1ce605fa0da8}">
+		<relationship name="preset">
+			<destination>{789b0a56-2091-4937-aeb1-faa03a555a0e}</destination>
+		</relationship>
+	</object>
 	<object class="EventMixerMaster" id="{4449a8d6-1d45-4006-a561-0f168e4f36f0}">
 		<relationship name="effectChain">
 			<destination>{76a12914-7c05-41d2-a3a1-05d90a057a47}</destination>
