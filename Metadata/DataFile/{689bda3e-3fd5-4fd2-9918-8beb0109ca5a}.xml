@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="DataFile" id="{689bda3e-3fd5-4fd2-9918-8beb0109ca5a}">
+		<property name="assetPath">
+			<value>IMPACTS/peaks/TOYMech_Slinky Suspended Hit Screwdriver_07.wav.reapeaks</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{57d7fe8b-147d-4c94-b91d-ca6309e34feb}</destination>
+		</relationship>
+	</object>
+</objects>

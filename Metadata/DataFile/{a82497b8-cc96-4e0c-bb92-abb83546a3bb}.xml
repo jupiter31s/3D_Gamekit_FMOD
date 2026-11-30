@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="DataFile" id="{a82497b8-cc96-4e0c-bb92-abb83546a3bb}">
+		<property name="assetPath">
+			<value>AIR/Bellows Small/peaks/AIRBlow_Bellows Small Leather Air Blow _EM272 Stereo_01.wav.reapeaks</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{57d7fe8b-147d-4c94-b91d-ca6309e34feb}</destination>
+		</relationship>
+	</object>
+</objects>

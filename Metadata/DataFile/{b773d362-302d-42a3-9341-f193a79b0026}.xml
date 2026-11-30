@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="DataFile" id="{b773d362-302d-42a3-9341-f193a79b0026}">
+		<property name="assetPath">
+			<value>Boulogner/WATER/260902_001.TAKE/peaks/260902_001_Tr3.WAV.reapeaks</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{57d7fe8b-147d-4c94-b91d-ca6309e34feb}</destination>
+		</relationship>
+	</object>
+</objects>
