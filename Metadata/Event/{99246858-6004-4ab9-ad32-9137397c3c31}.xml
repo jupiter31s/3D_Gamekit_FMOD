@@ -209,6 +209,9 @@
 		<property name="pitch">
 			<value>-15.5</value>
 		</property>
+		<relationship name="fadeInCurve">
+			<destination>{eeda8cce-9882-4b10-84b9-7d84f25ccea6}</destination>
+		</relationship>
 		<relationship name="fadeOutCurve">
 			<destination>{86a2108a-cc28-423f-a6cd-903a1b968eb0}</destination>
 		</relationship>
@@ -356,6 +359,14 @@
 		</relationship>
 	</object>
 	<object class="MixerBusPanner" id="{e146b330-dbb9-4e56-b9f1-51015b0f9ce0}" />
+	<object class="FadeCurve" id="{eeda8cce-9882-4b10-84b9-7d84f25ccea6}">
+		<relationship name="startPoint">
+			<destination>{5a1a81d9-6926-45fc-bffe-abbc3e716e02}</destination>
+		</relationship>
+		<relationship name="endPoint">
+			<destination>{9e17e341-a43a-4a14-b9b3-7a620c937d92}</destination>
+		</relationship>
+	</object>
 	<object class="FadeCurve" id="{86a2108a-cc28-423f-a6cd-903a1b968eb0}">
 		<relationship name="startPoint">
 			<destination>{8fd43bb5-e8d9-4386-b78d-b0a177505b88}</destination>
@@ -425,7 +436,7 @@
 			<value>0</value>
 		</property>
 		<property name="curveShape">
-			<value>-0.287602335</value>
+			<value>-0.0488233194</value>
 		</property>
 	</object>
 	<object class="AutomationPoint" id="{60abcfee-fe3c-4208-9e18-26e20dbbd6f3}">
@@ -495,6 +506,25 @@
 		</property>
 	</object>
 	<object class="MixerBusFader" id="{15cc2820-1f74-421b-95c3-8b0d6efc2929}" />
+	<object class="AutomationPoint" id="{5a1a81d9-6926-45fc-bffe-abbc3e716e02}">
+		<property name="position">
+			<value>0</value>
+		</property>
+		<property name="value">
+			<value>0</value>
+		</property>
+		<property name="curveShape">
+			<value>-0.239197686</value>
+		</property>
+	</object>
+	<object class="AutomationPoint" id="{9e17e341-a43a-4a14-b9b3-7a620c937d92}">
+		<property name="position">
+			<value>0.10000000000000001</value>
+		</property>
+		<property name="value">
+			<value>1</value>
+		</property>
+	</object>
 	<object class="AutomationPoint" id="{8fd43bb5-e8d9-4386-b78d-b0a177505b88}">
 		<property name="position">
 			<value>1.3500000000000001</value>
