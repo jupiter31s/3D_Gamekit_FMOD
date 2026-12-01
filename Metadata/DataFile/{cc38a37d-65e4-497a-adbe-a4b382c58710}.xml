@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="DataFile" id="{cc38a37d-65e4-497a-adbe-a4b382c58710}">
+		<property name="assetPath">
+			<value>Additional Foley Sounds/peaks/LETHRMvmt_Leather Jacket Movement Shuffle 04_NN_NTG 5.wav.reapeaks</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{57d7fe8b-147d-4c94-b91d-ca6309e34feb}</destination>
+		</relationship>
+	</object>
+</objects>

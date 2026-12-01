@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="DataFile" id="{01279d2e-3aab-4626-8098-7981f0f56042}">
+		<property name="assetPath">
+			<value>Additional Foley Sounds/peaks/OBJBag_Messenger Bag Movement Metal Buckle 09_NN_NTG 5.wav.reapeaks</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{57d7fe8b-147d-4c94-b91d-ca6309e34feb}</destination>
+		</relationship>
+	</object>
+</objects>

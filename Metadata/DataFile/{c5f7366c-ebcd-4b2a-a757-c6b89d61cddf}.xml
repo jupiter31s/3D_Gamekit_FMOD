@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="DataFile" id="{c5f7366c-ebcd-4b2a-a757-c6b89d61cddf}">
+		<property name="assetPath">
+			<value>Additional Foley Sounds/peaks/EQUIPRec_Hiking Rucksack Old Movement 21_NN_NTG 5.wav.reapeaks</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{57d7fe8b-147d-4c94-b91d-ca6309e34feb}</destination>
+		</relationship>
+	</object>
+</objects>

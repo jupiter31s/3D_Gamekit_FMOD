@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="DataFile" id="{062c1581-9a35-4903-9cb0-04d5ebae62a6}">
+		<property name="assetPath">
+			<value>Additional Foley Sounds/peaks/LETHRCreak_Leather Gloves Creak Medium Distance 18_NN_NTG 5.wav.reapeaks</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{57d7fe8b-147d-4c94-b91d-ca6309e34feb}</destination>
+		</relationship>
+	</object>
+</objects>

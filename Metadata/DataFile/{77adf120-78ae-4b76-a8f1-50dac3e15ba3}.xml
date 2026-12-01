@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="DataFile" id="{77adf120-78ae-4b76-a8f1-50dac3e15ba3}">
+		<property name="assetPath">
+			<value>Additional Foley Sounds/peaks/WEAPArmr_Metal Armour Movement Rattle 29_NN_NTG 5.wav.reapeaks</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{57d7fe8b-147d-4c94-b91d-ca6309e34feb}</destination>
+		</relationship>
+	</object>
+</objects>
