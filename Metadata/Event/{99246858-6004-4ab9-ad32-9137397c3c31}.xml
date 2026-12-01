@@ -186,6 +186,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{b5e40fdf-04b5-456f-be07-7640eaff14c7}">
+		<property name="volume">
+			<value>-80</value>
+		</property>
 		<property name="name">
 			<value>water</value>
 		</property>

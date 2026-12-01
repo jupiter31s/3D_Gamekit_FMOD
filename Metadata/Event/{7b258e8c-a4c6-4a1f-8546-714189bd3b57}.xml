@@ -165,7 +165,7 @@
 			<value>4</value>
 		</property>
 		<property name="volume">
-			<value>4.5</value>
+			<value>6.5</value>
 		</property>
 		<relationship name="sounds">
 			<destination>{300a39a2-aafd-42c7-a6ae-72d3f8f621dc}</destination>
@@ -205,6 +205,9 @@
 		</relationship>
 	</object>
 	<object class="EventMixerGroup" id="{00d4d86e-b1d1-4d24-a638-d0e98750f9f9}">
+		<property name="volume">
+			<value>-11</value>
+		</property>
 		<property name="name">
 			<value>Woosh</value>
 		</property>
