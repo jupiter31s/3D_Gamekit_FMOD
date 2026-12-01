@@ -164,6 +164,9 @@
 		<property name="length">
 			<value>4</value>
 		</property>
+		<property name="volume">
+			<value>4.5</value>
+		</property>
 		<relationship name="sounds">
 			<destination>{300a39a2-aafd-42c7-a6ae-72d3f8f621dc}</destination>
 			<destination>{cea1205b-b166-4015-8ff0-794f86285fb8}</destination>

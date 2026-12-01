@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{7aef86ea-9dab-4333-8bdf-2e073addca13}">
+		<property name="name">
+			<value>DamageType</value>
+		</property>
+		<relationship name="folder">
+			<destination>{71efd751-7b8c-4876-b3ae-efaffee6a664}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{5524e5cd-0548-4668-93d1-120540d64046}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{5524e5cd-0548-4668-93d1-120540d64046}">
+		<property name="parameterType">
+			<value>2</value>
+		</property>
+		<property name="maximum">
+			<value>2</value>
+		</property>
+		<property name="enumerationLabels">
+			<value>Damage</value>
+			<value>Death</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
