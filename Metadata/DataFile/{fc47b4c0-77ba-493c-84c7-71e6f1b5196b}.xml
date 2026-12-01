@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="DataFile" id="{fc47b4c0-77ba-493c-84c7-71e6f1b5196b}">
+		<property name="assetPath">
+			<value>Footsteps/Footsteps Rock/peaks/footsteps_rock_007.wav.reapeaks</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{57d7fe8b-147d-4c94-b91d-ca6309e34feb}</destination>
+		</relationship>
+	</object>
+</objects>
