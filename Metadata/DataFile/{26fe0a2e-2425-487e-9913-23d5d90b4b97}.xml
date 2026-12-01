@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="EncodableAsset" id="{e7a09844-bfb2-433b-8a9d-167ec5f5ec4e}">
+	<object class="DataFile" id="{26fe0a2e-2425-487e-9913-23d5d90b4b97}">
 		<property name="assetPath">
-			<value>AIR/Bellows Small/</value>
+			<value>Footsteps/Footsteps Mud/peaks/FEETHmn_Footsteps Water Sand Sludge Boots_NN_MKH 416_01.wav.reapeaks</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{57d7fe8b-147d-4c94-b91d-ca6309e34feb}</destination>

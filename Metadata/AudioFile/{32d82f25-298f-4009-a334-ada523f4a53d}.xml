@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="AudioFile" id="{c72aa005-f1b3-4806-932a-970370dea9c3}">
+	<object class="AudioFile" id="{32d82f25-298f-4009-a334-ada523f4a53d}">
 		<property name="assetPath">
-			<value>AIR/Bellows Small/AIRBlow_Bellows Small Leather Air Blow _EM272 Stereo_01.wav</value>
+			<value>Footsteps/Footsteps Mud/FEETHmn_Footsteps Water Sand Sludge Boots_NN_MKH 416_01.wav</value>
 		</property>
 		<property name="isStreaming">
 			<value>true</value>
@@ -11,10 +11,10 @@
 			<value>192</value>
 		</property>
 		<property name="channelCount">
-			<value>2</value>
+			<value>1</value>
 		</property>
 		<property name="length">
-			<value>117.504171875</value>
+			<value>83.05672916666667</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{57d7fe8b-147d-4c94-b91d-ca6309e34feb}</destination>

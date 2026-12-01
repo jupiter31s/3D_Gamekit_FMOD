@@ -1,20 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="AudioFile" id="{7a87c58a-025e-4b7c-94a6-d432f83f055e}">
+	<object class="AudioFile" id="{e284188d-1876-4c8a-b0ce-f031b1f3d31c}">
 		<property name="assetPath">
-			<value>AIR/Bellows Small/AIRBlow_Bellows Small Leather Air Blow _Geofón_01.wav</value>
-		</property>
-		<property name="isStreaming">
-			<value>true</value>
+			<value>AIR/Vital_Woosh_10.wav</value>
 		</property>
 		<property name="frequencyInKHz">
-			<value>192</value>
+			<value>44.0999985</value>
 		</property>
 		<property name="channelCount">
-			<value>1</value>
+			<value>2</value>
 		</property>
 		<property name="length">
-			<value>117.504171875</value>
+			<value>0.93000000000000005</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{57d7fe8b-147d-4c94-b91d-ca6309e34feb}</destination>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="EncodableAsset" id="{b9273741-a1ae-4f43-94a3-d303b7ea1ed7}">
+	<object class="EncodableAsset" id="{b1bf24fd-77c5-4bb1-956c-c7bf97a0f091}">
 		<property name="assetPath">
-			<value>AIR/Bellows Small/peaks/</value>
+			<value>Footsteps/Footsteps Mud/peaks/</value>
 		</property>
 		<relationship name="masterAssetFolder">
 			<destination>{57d7fe8b-147d-4c94-b91d-ca6309e34feb}</destination>
